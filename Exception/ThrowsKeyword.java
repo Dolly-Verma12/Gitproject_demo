@@ -4,9 +4,9 @@ class InsufficientBalance extends Exception{
    public String getMessage(){
     return "Insufficent Balance";
    }
-   public String geString(){
-    return "get string";
-   }
+//    public String geString(){
+//     return "get string";
+//    }
    InsufficientBalance(String data){
      super(data);
     // System.out.println(data);
@@ -28,9 +28,9 @@ public class ThrowsKeyword{
         }
         catch(InsufficientBalance e){
             System.out.println(e);
-            System.out.println(e.geString());
-            System.out.println(e.getMessage());
-            System.out.println(e.getStackTrace());
+            // System.out.println(e.geString());
+            // System.out.println(e.getMessage());
+            // System.out.println(e.getStackTrace());
         }
     }
 }
