@@ -1,3 +1,4 @@
+package Inhertance_questions;
 
 class Animal{
 void show(){

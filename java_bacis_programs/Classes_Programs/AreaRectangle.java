@@ -1,3 +1,4 @@
+package Classes_Programs;
 public class AreaRectangle{
  public static void main(String[] args){
  int l=20;

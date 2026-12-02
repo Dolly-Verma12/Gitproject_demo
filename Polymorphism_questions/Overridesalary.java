@@ -1,3 +1,4 @@
+package Polymorphism_questions;
 class Employee{
     void calculateSalary(){
      System.out.println("Employee: 100000");

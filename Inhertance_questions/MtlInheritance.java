@@ -1,3 +1,4 @@
+package Inhertance_questions;
 class Person{
 String Name="Krn";
 void name(){

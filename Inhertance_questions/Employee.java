@@ -1,3 +1,4 @@
+package Inhertance_questions;
 public class Employee{
 
 void display(String name, int Salary){

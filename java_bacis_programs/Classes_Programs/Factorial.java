@@ -1,3 +1,4 @@
+package Classes_Programs;
 public class Factorial {
  public static int fact(int n){
         

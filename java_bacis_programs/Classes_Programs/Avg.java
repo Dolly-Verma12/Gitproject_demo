@@ -1,3 +1,4 @@
+package Classes_Programs;
 public class Avg{
 public static void main(String[]args){
 int a,b,c;
