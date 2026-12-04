@@ -1,4 +1,4 @@
-package java_bacis_programs.Peer_learnig.Day3;
+package Peer_learnig.Day3;
  class BankP{
     void display(){
         System.out.println("Welcome to the bank ");
