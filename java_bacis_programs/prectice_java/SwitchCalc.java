@@ -41,7 +41,6 @@ public class SwitchCalc {
         case 2:c.mul(12,2,2,2);break;
         case 3:c.sub(4, 5);break;
         case 4:c.div(1, 2);break;
-       
         default:System.out.println("invalid case");
             break;
     }
